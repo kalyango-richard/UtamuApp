@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "313997306052",
+    "project_id": "utamuapp-f7163",
+    "storage_bucket": "utamuapp-f7163.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:313997306052:android:74af350ee86c6989830191",
+        "android_client_info": {
+          "package_name": "com.example.utamuapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPkTppa0syvzaxn1sUB9n4S20WvyS9-uw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
